@@ -1,0 +1,16 @@
+# ROS 2 编译生成目录
+/build/
+/install/
+/log/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# ROS 2 数据记录
+*.db3
+*.mcap
+*.bag
+
+# 临时文件
+*.swp
